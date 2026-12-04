@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>راهنمای ۳۲ دندان | نمودار تعاملی فک و تایمر مسواک — شاهدا دنتال</title>
+<meta name="description" content="نمودار تعاملی ۳۲ دندان دائمی با شماره FDI: نام فارسی، تعداد ریشه، سن رویش و نکته مراقبتی هر دندان، همراه با تایمر دو دقیقه‌ای مسواک و روشن‌شدن ربع‌های فعال.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%230E6B60' d='M12 2C8.7 2 6.5 4 6.5 7c0 1.7.5 2.9 1 4.3.5 1.4.6 2.6.4 3.9-.2 1.3-.5 2.7-.2 3.6.4 1.1 1.7 1.2 2.4.3.6-.8.9-2 1.1-3.2.1-.7.4-1.2.8-1.2s.7.5.8 1.2c.2 1.2.5 2.4 1.1 3.2.7.9 2 .8 2.4-.3.3-.9 0-2.3-.2-3.6-.2-1.3-.1-2.5.4-3.9.5-1.4 1-2.6 1-4.3C17.5 4 15.3 2 12 2z'/></svg>">
+</head>
+<body data-page="guide">
+
+<div id="site-rail"></div>
+<div id="site-header"></div>
+
+<main>
+
+  <section class="phero">
+    <div class="wrap">
+      <div class="eyebrow" data-i18n="sec.guide">راهنمای ۳۲ دندان</div>
+      <h1><span class="t-fa">نمودار فک: <em>۳۲ دندان</em> دائمی</span><span class="t-en">Dental chart: <em>32 permanent</em> teeth</span></h1>
+      <p class="lead" data-i18n="guide.sub">روی هر دندان بزنید تا نام فارسی، تعداد ریشه، سن رویش و نکته مراقبتی آن را ببینید.</p>
+      <div class="phero-meta">
+        <span class="pill on"><span class="t-fa">شماره‌گذاری FDI</span><span class="t-en">FDI numbering</span></span>
+        <span class="pill"><span class="t-fa">۱۶ دندان فک بالا + ۱۶ فک پایین</span><span class="t-en">16 upper + 16 lower</span></span>
+        <span class="pill"><span class="t-fa">۴ ربع × ۳۰ ثانیه مسواک</span><span class="t-en">4 quadrants × 30 s</span></span>
+        <span class="pill"><span class="t-fa">۱۷ تا ۲۵ سالگی: دندان عقل</span><span class="t-en">17–25: wisdom teeth</span></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="border-top:0">
+    <div class="wrap">
+      <div class="guide-top">
+
+        <div class="chart-card">
+          <div class="chart-legend">
+            <span><i></i><span class="t-fa">دندان انتخاب‌نشده</span><span class="t-en">Tooth</span></span>
+            <span class="lg-fill"><i></i><span class="t-fa">دندان انتخاب‌شده</span><span class="t-en">Selected</span></span>
+            <span class="lg-amb"><i></i><span class="t-fa">ربع در حال مسواک</span><span class="t-en">Quadrant being brushed</span></span>
+          </div>
+          <div class="chart" id="chart"></div>
+          <div class="chart-caption">
+            <span><span class="t-fa">بالا: فک بالا — راست تا چپ</span><span class="t-en">Top: upper jaw, right to left</span></span>
+            <span><span class="t-fa">پایین: فک پایین</span><span class="t-en">Bottom: lower jaw</span></span>
+            <span class="tabular">FDI 18–28 / 21–28 · 31–38 / 41–48</span>
+          </div>
+        </div>
+
+        <aside class="detail" id="detail" aria-live="polite"></aside>
+      </div>
+
+      <!-- brushing timer -->
+      <div class="timer-card">
+        <div class="ring-wrap">
+          <svg width="168" height="168" viewBox="0 0 168 168" aria-hidden="true">
+            <circle class="ring-bg" cx="84" cy="84" r="76"></circle>
+            <circle class="ring-fg" id="t-ring" cx="84" cy="84" r="76"></circle>
+          </svg>
+          <div class="ring-center">
+            <div class="rt" id="t-time">۰۲:۰۰</div>
+            <div class="rl" data-i18n="guide.timer">تایمر مسواک (۲ دقیقه)</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="eyebrow" data-i18n="guide.timer">تایمر مسواک (۲ دقیقه)</div>
+          <h2 class="h2" style="font-size:clamp(1.3rem,2.2vw,1.9rem);margin:10px 0 6px">
+            <span class="t-fa">هر ربع <em>۳۰ ثانیه</em> — و نمودار همراهی‌تان می‌کند</span>
+            <span class="t-en">30 seconds <em>per quadrant</em> — the chart follows along</span>
+          </h2>
+          <p class="lead" style="font-size:15px" data-i18n="guide.timer_sub">هر ربع ۳۰ ثانیه — دندان‌های همان ربع در نمودار روشن می‌شوند</p>
+
+          <div class="quad-list" id="quad-list">
+            <div class="quad"><span class="qn">۱</span><span class="ql">ربع راست بالا</span></div>
+            <div class="quad"><span class="qn">۲</span><span class="ql">ربع چپ بالا</span></div>
+            <div class="quad"><span class="qn">۳</span><span class="ql">ربع چپ پایین</span></div>
+            <div class="quad"><span class="qn">۴</span><span class="ql">ربع راست پایین</span></div>
+          </div>
+
+          <div class="timer-actions">
+            <button class="btn" id="t-start" type="button"><span data-i18n="guide.start">شروع مسواک</span></button>
+            <button class="btn btn-line" id="t-reset" type="button"><span data-i18n="guide.reset">بازنشانی</span></button>
+            <span class="pill" style="align-self:center">
+              <span class="t-fa">ربع فعال:</span><span class="t-en">Active quadrant:</span>
+              <b id="t-quad">—</b>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- how to brush -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="reveal">
+          <div class="eyebrow"><span class="t-fa">تکنیک</span><span class="t-en">Technique</span></div>
+          <h2 class="h2"><span class="t-fa">مسواک <em>درست</em> چه شکلی است؟</span><span class="t-en">What does <em>correct</em> brushing look like?</span></h2>
+        </div>
+        <p class="lead reveal" data-d="1"><span class="t-fa">چهار قاعده که بیشتر بیماران رعایت نمی‌کنند و همین باعث پوسیدگی گردن دندان و عقب‌نشینی لثه می‌شود.</span><span class="t-en">Four rules most patients skip — and the reason for neck decay and gum recession.</span></p>
+      </div>
+
+      <div class="faq reveal">
+        <details open>
+          <summary><span class="qnum">۰۱</span><span class="t-fa">زاویه ۴۵ درجه، نه افقی</span><span class="t-en">45 degrees, not horizontal</span></summary>
+          <div class="ans"><span class="t-fa">سر مسواک را <b>۴۵ درجه</b> به سمت لثه بگیرید و با حرکات کوچک لرزشی، مسواک را به سمت لبه دندان بکشید. مسواک کشیدن افقیِ شدید، لثه را عقب می‌برد و شیار گردن دندان را باز می‌کند.</span><span class="t-en">Hold the brush at <b>45°</b> toward the gum and use short vibrating strokes toward the tooth's edge. Aggressive horizontal scrubbing recedes the gum and notches the neck of the tooth.</span></div>
+        </details>
+        <details>
+          <summary><span class="qnum">۰۲</span><span class="t-fa">سطح جونده، داخل و بیرون — و نخ دندان</span><span class="t-en">Chewing, inner and outer — plus floss</span></summary>
+          <div class="ans"><span class="t-fa">دو دقیقه یعنی حدود <b>۳۰ ثانیه برای هر ربع</b>. مسواک به ۴۰٪ سطح بین‌دندانی نمی‌رسد؛ نخ دندان یا برس بین‌دندانی روزی یک‌بار، معمولاً پیش از مسواک شب، لازم است.</span><span class="t-en">Two minutes means about <b>30 seconds per quadrant</b>. A brush misses ~40% of the contact surfaces, so floss or an interdental brush once a day, before nighttime brushing.</span></div>
+        </details>
+        <details>
+          <summary><span class="qnum">۰۳</span><span class="t-fa">مسواک نرم، فشار کم، هر ۳ ماه</span><span class="t-en">Soft brush, light pressure, every 3 months</span></summary>
+          <div class="ans"><span class="t-fa">مسواک سخت آسیب می‌زند؛ <b>نرم</b> انتخاب درست است. فشار زیاد فقط مینا و لثه را خراب می‌کند. مسواک را هر <b>سه ماه</b> یا پس از بیماری عوض کنید و آن را عمودی نگه دارید تا خشک شود.</span><span class="t-en">A hard brush damages; <b>soft</b> is correct. Extra pressure only harms enamel and gums. Replace it <b>every three months</b> or after an illness, and store it upright to dry.</span></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div id="site-footer"></div>
+<script src="script.js"></script>
+</body>
+</html>

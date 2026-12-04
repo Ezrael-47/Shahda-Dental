@@ -1,0 +1,41 @@
+{
+  "brand": "Shahda-Dental",
+  "clinic": {
+    "name_fa": "کلینیک دندانپزشکی شاهدا",
+    "name_en": "Shahda Dental Clinic",
+    "tagline_fa": "طبیعتِ لبخند، با دقتِ علم",
+    "tagline_en": "Nature of the smile, with scientific precision",
+    "established_fa": "۱۳۹۴",
+    "established": 1394,
+    "license_fa": "پروانه بهداشت و درمان ۱۴۷۳/۸۸۲",
+    "team": 7
+  },
+  "contact": {
+    "phone_fa": "۰۲۱ ۸۸۷۷ ۴۵۲۱",
+    "phone": "+982188774521",
+    "mobile_fa": "۰۹۱۲ ۳۴۵ ۶۷۸۹",
+    "mobile": "+989123456789",
+    "whatsapp": "989123456789",
+    "email": "info@shahda-dental.ir",
+    "address_fa": "تهران، خیابان ولیعصر، بالاتر از پارک ساعی، پلاک ۴۲، طبقه دوم",
+    "address_en": "Taleghani St., No. 42, 2nd Floor, Tehran, Iran",
+    "emergency_fa": "اورژانس ۲۴ ساعته: ۰۹۱۲ ۳۴۵ ۶۷۸۹",
+    "instagram": "@shahda.dental",
+    "telegram": "@shahda_dental"
+  },
+  "hours": [
+    { "day_fa": "شنبه تا چهارشنبه", "day_en": "Sat – Wed", "time_fa": "۰۹:۰۰ تا ۲۰:۰۰", "time_en": "09:00 – 20:00" },
+    { "day_fa": "پنجشنبه", "day_en": "Thursday", "time_fa": "۰۹:۰۰ تا ۱۴:۰۰", "time_en": "09:00 – 14:00" },
+    { "day_fa": "جمعه و تعطیلات رسمی", "day_en": "Friday & holidays", "time_fa": "تعطیل", "time_en": "Closed" }
+  ],
+  "booking": {
+    "slot_minutes": 30,
+    "advance_days": 3,
+    "free_checkup": true
+  },
+  "social": {
+    "instagram": "https://instagram.com/shahda.dental",
+    "telegram": "https://t.me/shahda_dental",
+    "eita": "https://eitaa.com/shahda_dental"
+  }
+}

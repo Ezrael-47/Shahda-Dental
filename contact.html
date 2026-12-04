@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تماس، رزرو نوبت و اورژانس دندانپزشکی | شاهدا دنتال</title>
+<meta name="description" content="رزرو نوبت دندانپزشکی شاهدا: فرم درخواست نوبت، نشانی کلینیک، ساعات کاری، شماره تماس و اورژانس ۲۴ ساعته دندان.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%230E6B60' d='M12 2C8.7 2 6.5 4 6.5 7c0 1.7.5 2.9 1 4.3.5 1.4.6 2.6.4 3.9-.2 1.3-.5 2.7-.2 3.6.4 1.1 1.7 1.2 2.4.3.6-.8.9-2 1.1-3.2.1-.7.4-1.2.8-1.2s.7.5.8 1.2c.2 1.2.5 2.4 1.1 3.2.7.9 2 .8 2.4-.3.3-.9 0-2.3-.2-3.6-.2-1.3-.1-2.5.4-3.9.5-1.4 1-2.6 1-4.3C17.5 4 15.3 2 12 2z'/></svg>">
+</head>
+<body data-page="contact">
+
+<div id="site-rail"></div>
+<div id="site-header"></div>
+
+<main>
+
+  <section class="phero">
+    <div class="wrap">
+      <div class="eyebrow" data-i18n="nav.contact">تماس و نوبت</div>
+      <h1><span class="t-fa">نوبت بگیرید، <em>درد را</em> همین امروز تمام کنید</span><span class="t-en">Book a slot and <em>end the pain</em> today</span></h1>
+      <p class="lead"><span class="t-fa">فرم زیر را پر کنید؛ همکاران ما حداکثر تا دو ساعت تماس می‌گیرند و نوبت ۳۰ دقیقه‌ای شما را ثبت می‌کنند. اگر درد شدید یا تورم صورت دارید، مستقیم تماس بگیرید.</span><span class="t-en">Fill the form and we call back within two hours to confirm a 30-minute slot. Severe pain or facial swelling — call us directly.</span></p>
+      <div class="phero-meta">
+        <span class="pill on"><span class="t-fa">پاسخ‌گویی حداکثر ۲ ساعت</span><span class="t-en">Reply within 2 hours</span></span>
+        <span class="pill"><span class="t-fa">شنبه تا چهارشنبه ۹ تا ۲۰</span><span class="t-en">Sat–Wed 09:00–20:00</span></span>
+        <span class="pill"><span class="t-fa">اورژانس ۲۴ ساعته</span><span class="t-en">24/7 emergency</span></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="border-top:0">
+    <div class="wrap">
+      <div class="c-grid">
+
+        <!-- booking form -->
+        <div class="reveal">
+          <div class="eyebrow"><span class="t-fa">درخواست نوبت</span><span class="t-en">Booking request</span></div>
+          <h2 class="h2" style="font-size:clamp(1.4rem,2.4vw,2rem);margin-bottom:20px">
+            <span class="t-fa">فرم <em>نوبت‌گیری</em></span><span class="t-en">The <em>booking</em> form</span>
+          </h2>
+
+          <form class="form" id="book-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name" data-i18n="form.name">نام و نام خانوادگی</label>
+                <input id="f-name" name="name" type="text" autocomplete="name" placeholder="مثلاً سارا محمدی">
+                <span class="err" data-i18n="form.err_name">لطفاً نام خود را وارد کنید</span>
+              </div>
+              <div class="field">
+                <label for="f-phone" data-i18n="form.phone">شماره موبایل</label>
+                <input id="f-phone" name="phone" type="tel" inputmode="numeric" dir="ltr" placeholder="09123456789" style="text-align:right">
+                <span class="err" data-i18n="form.err_phone">شماره موبایل معتبر وارد کنید (۱۱ رقم)</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-service" data-i18n="form.service">موضوع مراجعه</label>
+                <select id="f-service" name="service">
+                  <option value="">—</option>
+                </select>
+                <span class="err" data-i18n="form.err_service">یک گزینه انتخاب کنید</span>
+              </div>
+              <div class="field">
+                <label for="f-date" data-i18n="form.date">تاریخ ترجیحی</label>
+                <input id="f-date" name="date" type="date">
+                <span class="err">&nbsp;</span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-msg" data-i18n="form.msg">توضیح (اختیاری)</label>
+              <textarea id="f-msg" name="msg" rows="4" placeholder="مثلاً: درد دندان فک پایین راست از دیروز، حساس به سرد"></textarea>
+            </div>
+
+            <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center">
+              <button class="btn" type="submit"><span data-i18n="cta.send">ارسال درخواست</span></button>
+              <span style="font-size:13px;color:var(--ink-3)">
+                <span class="t-fa">با ارسال فرم، رضایت از تماس تلفنی را می‌دهید.</span>
+                <span class="t-en">By sending you agree to be contacted by phone.</span>
+              </span>
+            </div>
+          </form>
+
+          <!-- live clock block -->
+          <div class="bigclock" style="margin-top:34px">
+            <div class="bc-item">
+              <div class="k" data-i18n="clock.date">تاریخ شمسی</div>
+              <div class="v" data-bc="date" style="font-size:18px">—</div>
+            </div>
+            <div class="bc-item">
+              <div class="k" data-i18n="clock.time">ساعت</div>
+              <div class="v bc-time"><span data-bc="hm">--:--</span><span class="sec" data-bc="sec">:--</span></div>
+            </div>
+            <div class="bc-item">
+              <div class="k"><span class="pulse-dot"></span> اورژانس</div>
+              <div class="v" style="font-size:19px">۲۴/۷</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- info panel -->
+        <div class="reveal" data-d="1">
+          <div class="info-panel">
+            <div class="ip-head">
+              <span class="t-fa">کلینیک دندانپزشکی شاهدا</span>
+              <span class="t-en">Shahda Dental Clinic</span>
+              <span class="tabular" style="font-family:var(--serif);font-style:italic;font-weight:400">Est. ۱۳۹۴</span>
+            </div>
+            <div class="ip-body">
+
+              <div class="ip-row">
+                <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                <span><span class="k">نشانی</span><span class="v">تهران، خیابان ولیعصر، بالاتر از پارک ساعی، پلاک ۴۲، طبقه دوم</span></span>
+              </div>
+
+              <div class="ip-row">
+                <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4.5 6.5c0 7.5 5.5 13 13 13l2-3.5-4-2-1.8 1.8a13.5 13.5 0 0 1-5-5L10.5 9l-2-4z"/></svg>
+                <span><span class="k">تلفن و موبایل</span><span class="v tabular">۰۲۱ ۸۸۷۷ ۴۵۲۱ · ۰۹۱۲ ۳۴۵ ۶۷۸۹</span></span>
+              </div>
+
+              <div class="ip-row">
+                <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg>
+                <span><span class="k">ایمیل</span><span class="v" dir="ltr">info@shahda-dental.ir</span></span>
+              </div>
+
+              <div style="margin-top:8px">
+                <span class="k" style="font-size:12.5px;color:var(--ink-3);letter-spacing:.08em">ساعات کاری</span>
+                <table class="hours-table">
+                  <thead><tr><th>روز</th><th>ساعت</th></tr></thead>
+                  <tbody>
+                    <tr><td>شنبه تا چهارشنبه</td><td class="tabular">۰۹:۰۰ تا ۲۰:۰۰</td></tr>
+                    <tr><td>پنجشنبه</td><td class="tabular">۰۹:۰۰ تا ۱۴:۰۰</td></tr>
+                    <tr><td>جمعه و تعطیلات رسمی</td><td>تعطیل</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="emg">
+                <h4>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4 2.5 20h19z"/><path d="M12 10v4"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg>
+                  <span class="t-fa">اورژانس دندان</span><span class="t-en">Dental emergency</span>
+                </h4>
+                <p><span class="t-fa">درد شدید، تورم صورت، خونریزی بعد از کشیدن، دندان شکسته یا کنده‌شده را همان روز ببینیم. دندان کنده‌شده را از تاج بگیرید، با شیر بشورید و در شیر نگه دارید.</span><span class="t-en">Severe pain, swelling, post-extraction bleeding, a broken or knocked-out tooth — seen the same day. Hold an avulsed tooth by the crown, rinse in milk and keep it there.</span></p>
+                <a class="tel" href="tel:09123456789" dir="ltr">0912 345 6789</a>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap band-in">
+      <div class="reveal">
+        <div class="eyebrow" style="color:#F0C98A"><span class="t-fa">دسترسی</span><span class="t-en">Getting here</span></div>
+        <h2 class="h2"><span class="t-fa">ولیعصر، <em>روبه‌روی ساعی</em></span><span class="t-en">Valiasr St., <em>across from Saeei</em></span></h2>
+        <p><span class="t-fa">ایستگاه متروی میدان ونک ۸ دقیقه پیاده · پارکینگ طبقاتی پلاک ۴۰ · ورودی اختصاصی با آسانسور.</span><span class="t-en">Vanak metro 8 min on foot · multi-storey car park at no. 40 · step-free lift access.</span></p>
+      </div>
+      <div class="band-actions reveal" data-d="1">
+        <a class="btn" href="tel:02188774521"><span class="tabular">۰۲۱ ۸۸۷۷ ۴۵۲۱</span></a>
+        <a class="btn btn-line" style="border-color:#F0C98A;color:#F0C98A" href="services.html"><span data-i18n="sec.services">فهرست درمان‌ها</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div id="site-footer"></div>
+<script src="script.js"></script>
+</body>
+</html>
